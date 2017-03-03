@@ -8,7 +8,7 @@ Code must be formatted to agreed coding standards. Coding standards keep the cod
 **Code Review:**
 Code Review, or Peer Code Review, is the act of consciously and systematically convening with one’s fellow programmers to check each other’s code for mistakes, and has been repeatedly shown to accelerate and streamline the process of software development like few other practices can. 
 
-Verifying coding standars will be very tough while reviewing large chunks of code, the below explains how to Automate coding standards verification process using continuous integration (jenkins).
+Verifying coding standars will be very tough while reviewing large chunks of code, the below explains how to **_Automate coding standards verification process using continuous integration (jenkins)_.**
 
 **Continuous Integration and Coding Standards:**
 
