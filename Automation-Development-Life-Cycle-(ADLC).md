@@ -1,6 +1,6 @@
 The Automation Development life cycle involves in parallel with the software development life cycle.
 Defining an architecture for ADLC is very important as it is going to support the development efforts longer term. In today's world, testing teams seem to be gaining in the ability to define proper automation framework architectures. Even if testing team goes for an licensing product, they still need to align the product and testing model to their domain, skill set and requirements.
-
+![adlc](https://user-images.githubusercontent.com/4667360/28746384-06bf7284-74a9-11e7-8467-242075d32cde.png)
 1. **Automation Feasibility Analysis**  
 Feasibility Analysis plays an important role in automation testing. Basically it can be referred as a checklist against which we need to be automated or which need to check if the particular test case can be automated.
 
