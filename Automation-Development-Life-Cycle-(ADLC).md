@@ -36,3 +36,4 @@ The initial development works for automation is always higher and its maintenanc
 4. Use development tools for automation, often people forget that automation requires same set of tools and practices associated with production software development. A good example is version control, bug reporting  and processes.  
 5. The more reuse of tools, techniques and process you can create more efficient automation simply because you don't have to train your team or establish unique tools and process.  
 6. Deliver automation one release behind the product delivery schedule, it allows the features to stabilize and sufficient time for proper automation development.
+![adlc1](https://user-images.githubusercontent.com/4667360/28746874-830281ae-74b0-11e7-9250-c9907913d853.png)
