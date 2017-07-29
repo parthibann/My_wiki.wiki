@@ -5,17 +5,17 @@ Defining an architecture for ADLC is very important as it is going to support th
 Feasibility Analysis plays an important role in automation testing. Basically it can be referred as a checklist against which we need to be automated or which need to check if the particular test case can be automated.
 
 2. **Test Strategy**  
-Test Strategy is also known as test approach defines how testing would be carried out. Test approach has two techniques:
-Proactive - An approach in which the test design process is initiated as early as possible in order to find and fix the defects before the build is created.
-Reactive - An approach in which the testing is not started until after design and coding are completed.
+Test Strategy is also known as test approach defines how testing would be carried out. Test approach has two techniques:  
+_Proactive_ - An approach in which the test design process is initiated as early as possible in order to find and fix the defects before the build is created.  
+_Reactive_ - An approach in which the testing is not started until after design and coding are completed.
 
 3. **Environment Setup**  
 By name itself you can understand that we need to setup machine or remote machine where our test case will execute. Test environment set up phase has following tasks:
-Sufficient tool licenses
-Sufficient add-ins licenses
-Sufficient utilities like comparison tools, advance text editors etc.
-Implementation of automation framework
-AUT access and valid credentials
+    * Sufficient tool licenses
+    * Sufficient add-ins licenses
+    * Sufficient utilities like comparison tools, advance text editors etc.
+    * Implementation of automation framework
+    * AUT access and valid credentials
 
 4. **Test Script Development**  
 In this phase you have to start develop automation script and make sure all test script is running fine and should be stable enough.
