@@ -1,3 +1,32 @@
+#### Version Control System:
+
+Software development teams manage changes to source code using version control systems. Version control software keeps track of every modification to the code in a special kind of database. Software teams that do not use any form of version control often run into problems like not knowing which changes that have been made are available to users or the creation of incompatible changes between two unrelated pieces of work that must then be painstakingly untangled and reworked.
+
+#### Advantages of VCS:
+
+1. A complete long-term change history of every file. This means every change made by many individuals over the years.
+2. Branching and merging. Having team members work concurrently is a no-brainer, but even individuals working on their own can benefit from the ability to work on independent streams of changes.
+3. Traceability. Being able to trace each change made to the software and connect it to other project management software and bug tracking tools, and being able to annotate each change with a message describing the purpose and intent of the change can help not only with root cause analysis and other forensics.
+
+#### GIT:
+Git is a Distributed / De-Centralized Version Control System(DVCS). One of the biggest advantages of Git is its branching capabilities. Git branches are cheap and easy to merge. This facilitates the feature branch workflow popular with many Git users.
+
+Feature branches provide an isolated environment for every change to your codebase. When a developer wants to start working on something—no matter how big or small—they create a new branch. This ensures that the master branch always contains production-quality code.
+
+#### Centralized vs Distributed
+
+|Centralized(SVN) | Distributed(GIT)|
+|-----|:-----:|
+|each developer gets a working copy that points back to a single central repository| each developer gets their own local repository, complete with a full history of commits.|
+| required network connection to create new commits. | new commits are created locally and hence network connection is not required.|
+| require network connection to perform diffs between commits.| Having a full local history makes Git fast, and perform diffs between commits locally|
+| If someone breaks the production branch then other developers can’t check in their changes until it’s fixed.|Everybody can continue going about their business in their own local repositories.|
+
+![centralizedvsdecentralized](https://user-images.githubusercontent.com/4667360/33796752-f2491216-dd20-11e7-83a0-3d390274c931.png)
+-----------
+### Git Cheat Sheet
+-----------
+
 <h5 style="color:#416a95">Git Basics</h5>
 
 | Commands      | Description   |
@@ -104,3 +133,5 @@
 | git push `<remote>` --force| Forces the git push even if it results in a non-fast-forward merge. Do not use the --force flag unless you’re absolutely sure you know what you’re doing. |
 | git push `<remote>` --all| Push all of your local branches to the specified remote. |
 | git push `<remote>` --tags| Tags aren’t automatically pushed when you push a branch or use the --all flag. The --tags flag sends all of your local tags to the remote repo. |
+
+-----------
