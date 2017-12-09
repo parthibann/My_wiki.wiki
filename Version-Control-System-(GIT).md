@@ -142,3 +142,32 @@ The core idea behind the Feature Branch Workflow is that all feature development
 The Feature Branch Workflow assumes a central repository, and master represents the official project history. Instead of committing directly on their local master branch, developers create a new branch every time they start work on a new feature. Git makes no technical distinction between the master branch and feature branches, so developers can edit, stage, and commit changes to a feature branch. 
 
 In addition, feature branches can (and should) be pushed to the central repository. This makes it possible to share a feature with other developers without touching any official code. Since master is the only “special” branch, storing several feature branches on the central repository doesn’t pose any problems.
+
+	git checkout master
+	git pull
+	git checkout -b <feature name>
+	git status
+	git add <filename>
+	git commit -m <commit message>
+	git checkout master
+	git pull
+	git merge <(branch) - feature name>
+	git status
+	git push origin master
+
+or
+
+	git checkout master
+  	git pull
+  	git checkout -b <featuer name>
+  	git status
+  	git add <filename>
+  	git commit -m <commit message>
+  	git fetch origin master
+  	git rebase master
+  	git rebase --continue (if required)
+  	git checkout master
+  	git pull
+  	git merge <(branch) - feature name>
+  	git status
+  	git push origin master
