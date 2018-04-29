@@ -1,6 +1,8 @@
 
 A developer may have created source code which works under Linux but which isn't currently packaged for your version of Linux. The packaging formats used by different distributions of Linux can be a pain point for software developers wishing to release their projects in an easily consumable way. Debian and Ubuntu rely on .deb packages, while Fedora and RedHat both use .rpm style packaging systems. 
 
+![linux-package3](https://user-images.githubusercontent.com/4667360/39408133-b4e3806c-4bef-11e8-9404-21ef32caaa79.png)
+
 Using fpm, you can easily create both .deb and .rpm files without having to know any of the commands of the packaging tools that it leverages. fpm can make your life easier when attempting to create packages to use across your infrastructure or when distributing publicly downloadable packages of your project. fpm is a command-line program designed to help you build packages.
 
 #### Installing FPM:
