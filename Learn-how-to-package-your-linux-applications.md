@@ -1,3 +1,4 @@
+
 A developer may have created source code which works under Linux but which isn't currently packaged for your version of Linux. The packaging formats used by different distributions of Linux can be a pain point for software developers wishing to release their projects in an easily consumable way. Debian and Ubuntu rely on .deb packages, while Fedora and RedHat both use .rpm style packaging systems. 
 
 Using fpm, you can easily create both .deb and .rpm files without having to know any of the commands of the packaging tools that it leverages. fpm can make your life easier when attempting to create packages to use across your infrastructure or when distributing publicly downloadable packages of your project. fpm is a command-line program designed to help you build packages.
@@ -73,18 +74,35 @@ There are also quite a few options for the target packaging formats that you wis
 | puppet | A puppet module that can be used to install on various systems. | |
 
 
-We can use the directory structure to build multiple packaging formats. For instance, we could then create a .deb package by typing:
+We can use the directory structure to build multiple packaging formats. For Example:
 
+1. Create a folder named <test_package> inside /tmp folder
+2. Create a text file <test_file.txt> inside the newly created dir <test_package>
+3. run the following fpm command.
 
-    fpm -s dir -t deb -C /tmp/project --name project_name --version 1.0.0 --iteration 1 --depends debian_dependency1 --description "A sample package" .
     
+       fpm -s dir -t deb -C /tmp/test_package --name test_project --version 1.0.0 --iteration 1 --description "A sample debain package" .
 
-This will create a package called project-name_1.0.0-1_amd64.deb in the current directory.
+This will create a package called test-project_1.0.0-1_amd64.deb in the current directory.
+
+you can install the newly created package using the following command.
+
+    dpkg -i test-project_1.0.0-1_amd64.deb
+
+Check the installation using the following command:
+
+    dpkg -s test-project
+
+To view the installation path, use the following command:
+
+    dpkg -L test-project
+
+Remove the package using the following command:
+
+    dpkg -r test-project
 
 You can then modify a few of the options to create an .rpm package (assuming you installed the rpm package from the repositories):
 
+    fpm -s dir -t rpm -C /tmp/test_package --name test_project --version 1.0.0 --iteration 1 --description "A sample rpm package" .
 
-    fpm -s dir -t rpm -C /tmp/project --name project_name --version 1.0.0 --iteration 1 --depends  redhat_dependency1 --description "A sample package" .
-
-    
-This will create a package called project_name-1.0.0-1.x86_64.rpm in your current directory.
+This will create a package called test_project-1.0.0-1.x86_64.rpm in your current directory.
