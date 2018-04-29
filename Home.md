@@ -6,3 +6,4 @@ Welcome to the Technology wiki!
 * [Cryptography](https://github.com/parthibann/My_wiki/wiki/Cryptography)
 * [Git Cheat Sheet](https://github.com/parthibann/My_wiki/wiki/Git-Cheat-Sheet)
 * [Rundeck API](https://github.com/parthibann/My_wiki/wiki/Rundeck-API)
+* [Packaging linux applications](https://github.com/parthibann/My_wiki/wiki/Learn-how-to-package-your-linux-applications)
