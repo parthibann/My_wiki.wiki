@@ -211,6 +211,6 @@ In browser open "http://localhost:3000/" and login using "admin/admin" credentia
 
 3. Under configuration -> datasources, create new prometheus datasource specifying the prometheus url "http://localhost:9090"
 
-4. Go to dashboards and create new dashboard and view the results or import the ![sample json](https://drive.google.com/open?id=1aUhSGr0wtGe_ziqsWqBCk3s4PBaXBwoG) for dashboards.
+4. Go to dashboards and create new dashboard and view the results or import the sample json(https://drive.google.com/open?id=1aUhSGr0wtGe_ziqsWqBCk3s4PBaXBwoG) for dashboards.
 
 ![flask-app - Grafana](https://user-images.githubusercontent.com/4667360/76500237-32cda080-6466-11ea-96a4-c472fec0d990.png)
